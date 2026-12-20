@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 264" width="1280" height="264" role="img" aria-labelledby="title description">
+  <title id="title">Umbra · Mobile Security</title>
+  <desc id="description">A solar eclipse and the launch button for the 61-second Android demonstration.</desc>
+  <defs>
+    <linearGradient id="night" x2="1" y2=".2">
+      <stop stop-color="#0c101b"/><stop offset="1" stop-color="#172039"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset=".25" stop-color="#ffac60"/>
+      <stop offset=".39" stop-color="#eb8952" stop-opacity=".8"/>
+      <stop offset=".63" stop-color="#b36154" stop-opacity=".27"/>
+      <stop offset="1" stop-color="#975a58" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="flare">
+      <stop stop-color="#fffce4"/><stop offset=".12" stop-color="#ffe08d"/>
+      <stop offset="1" stop-color="#ffad5a" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="bounds"><rect width="1280" height="264" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#bounds)">
+    <rect width="1280" height="264" fill="url(#night)"/>
+    <g transform="translate(999 132)">
+      <g fill="none" stroke="#5c6990" opacity=".52" transform="rotate(-18)">
+        <ellipse rx="413" ry="117"/><ellipse rx="512" ry="146"/>
+        <circle r="146" stroke-dasharray="2 10"/><circle r="184" stroke-width=".8"/>
+        <circle cx="-413" r="4" fill="#ffe6c5"/><circle cx="188" cy="104" r="3" fill="#c4cedf"/>
+      </g>
+      <circle r="222" fill="url(#glow)"/>
+      <circle r="85" fill="#101522" stroke="#ffc375" stroke-width="6"/>
+      <circle r="85" fill="none" stroke="#fff9d7" stroke-width="2"/>
+      <g transform="translate(69 50)">
+        <circle r="59" fill="url(#flare)"/>
+        <path d="M0 -34 Q1 -2 48 0 Q1 1 0 34 Q-1 1 -48 0 Q-1 -1 0 -34" fill="#fffde8"/>
+      </g>
+    </g>
+    <g fill="#cbd7e9">
+      <circle cx="451" cy="71" r="1.5"/><circle cx="689" cy="143" r="2"/>
+      <circle cx="734" cy="47" r="2"/><circle cx="1135" cy="193" r="1.5"/>
+      <circle cx="1220" cy="47" r="2"/><circle cx="1192" cy="205" r="2"/>
+      <circle cx="833" cy="163" r="1"/><circle cx="796" cy="202" r="1.8"/>
+      <circle cx="545" cy="212" r="1.7"/><circle cx="614" cy="39" r="1.3"/>
+      <path d="M631 101l4 8l8 3l-8 3l-4 8l-3 -8l-8 -3l8 -3Z"/>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="59" y="60" font-size="18" fill="#b7c1d6" letter-spacing="4">MOBILE SECURITY  /  01</text>
+      <text x="54" y="147" fill="#faf8f2" font-size="85" font-weight="700" letter-spacing="14">UMBRA</text>
+      <rect x="58" y="178" width="248" height="48" rx="24" fill="#ffcd87"/>
+      <path d="M83 194L97 202L83 210Z" fill="#141726"/>
+      <text x="112" y="208" font-size="17" fill="#141726" font-weight="700" letter-spacing="1">PLAY DEMO · 01:01</text>
+    </g>
+  </g>
+</svg>

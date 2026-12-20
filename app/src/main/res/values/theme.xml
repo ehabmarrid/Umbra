@@ -1,0 +1,9 @@
+<resources>
+    <color name="night">#0C101B</color>
+    <style name="Theme.Umbra" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/night</item>
+        <item name="android:colorAccent">#FFCF88</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+    <string name="app_name" translatable="false">Umbra</string>
+</resources>
